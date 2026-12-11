@@ -3,14 +3,14 @@ Daily C++ practice: my NeetCode 150 solutions with notes on each idea and its co
 
 ## Progress
 
-Solved: 23 / 150
+Solved: 26 / 150
 
 | Topic | Solved |
 |---|---|
 | Arrays & Hashing | 9 / 9 ✓ |
 | Two Pointers | 5 / 5 ✓ |
-| Sliding Window | 5 / 6 |
-| Binary Search | 4 / 7 |
+| Sliding Window | 6 / 6 ✓ |
+| Binary Search | 6 / 7 |
 | Linked List | 0 / 11 |
 | Stack | 0 / 6 |
 | Trees | 0 / 15 |
