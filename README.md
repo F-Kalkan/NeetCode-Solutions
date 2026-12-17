@@ -3,7 +3,7 @@ Daily C++ practice: my NeetCode 150 solutions with notes on each idea and its co
 
 ## Progress
 
-Solved: 28 / 150
+Solved: 29 / 150
 
 | Topic | Solved |
 |---|---|
@@ -12,7 +12,7 @@ Solved: 28 / 150
 | Sliding Window | 6 / 6 ✓ |
 | Binary Search | 7 / 7 ✓ |
 | Linked List | 1 / 11 |
-| Stack | 0 / 6 |
+| Stack | 1 / 6 |
 | Trees | 0 / 15 |
 | Tries | 0 / 3 |
 | Backtracking | 0 / 10 |
